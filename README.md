@@ -22,6 +22,7 @@ A structured, self-contained Markdown repository of Warren E. Buffett's public c
 | [`05-interviews/`](05-interviews/) | Television, Broadcast & Print Interviews (1999–2026) | 1999–2026 | 62 | 821,643 |
 | [`06-essays-and-op-eds/`](06-essays-and-op-eds/) | Essays, Articles & Op-Eds (1951–2018) | 1951–2018 | 15 | 38,625 |
 | [`07-speeches-and-testimony/`](07-speeches-and-testimony/) | University Lectures, Q&A Sessions & Congressional Testimony (1991–2015) | 1991–2015 | 20 | 162,898 |
+| [`08-recommended-books/`](08-recommended-books/) | Index of books Buffett has recommended, with primary-source citations (no book text) | n/a | 1 | n/a |
 
 ## Metadata Schema (YAML Frontmatter)
 
