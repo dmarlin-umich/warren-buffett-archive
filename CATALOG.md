@@ -4,7 +4,7 @@ This catalog indexes the **252-document communications corpus** (**3,203,565 wor
 
 ## Companion indexes
 
-- [Correspondence and personal accounts](09-correspondence-and-personal-accounts/README.md) covers 387 source records, including 203 in [firsthand recollections and reported correspondence](09-correspondence-and-personal-accounts/firsthand-recollections.md) with dates and verification status.
+- [Correspondence and personal accounts](09-correspondence-and-personal-accounts/README.md) covers 405 source records, including 203 in [firsthand recollections and reported correspondence](09-correspondence-and-personal-accounts/firsthand-recollections.md) with dates and verification status.
 - [Books Buffett recommended](08-recommended-books/) links to Buffett’s recommendations.
 
 ## Summary by Collection
