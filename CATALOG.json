@@ -7,7 +7,17 @@
     {
       "title": "Correspondence and personal accounts",
       "path": "09-correspondence-and-personal-accounts/README.md",
-      "records": 159
+      "records": 362,
+      "sections": [
+        {
+          "path": "09-correspondence-and-personal-accounts/README.md",
+          "records": 159
+        },
+        {
+          "path": "09-correspondence-and-personal-accounts/firsthand-recollections.md",
+          "records": 203
+        }
+      ]
     }
   ],
   "categories": [

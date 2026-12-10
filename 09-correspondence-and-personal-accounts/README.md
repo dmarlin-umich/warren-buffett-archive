@@ -6,6 +6,8 @@ Dates identify the letter, publication, social post, or public response. Approxi
 
 Sources reviewed December 9–10, 2026. X post text and permalinks were checked through publisher reproductions or public mirrors. LinkedIn dates shown by the publisher are used when available. Dates for activity links with relative timestamps are given in UTC from their public IDs. The Reddit comments and permalinks were checked in the [parent r/Omaha thread](https://www.reddit.com/r/Omaha/comments/1ita723/who_was_the_most_famous_persons_you_have_ever_met/), dated February 19, 2025. Standalone social URLs did not render in the link checker. Reddit comment dates are shown at month precision.
 
+The [firsthand recollections and reported correspondence](firsthand-recollections.md) page adds 203 indexed episodes from meeting transcripts, shareholder letters, and interviews, with links to the relevant passages.
+
 ## Correspondence to individuals
 
 | Date | Recipient, narrator, or claim | Verification status | Summary | Sources |
